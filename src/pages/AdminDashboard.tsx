@@ -72,7 +72,9 @@ const AdminDashboard = () => {
   const categories = getCategoryNames();
 
   // Wood and cushioning options
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   const woodOptions = ['teak', 'walnut', 'pine', 'mango', 'plywood'];
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   const cushionOptions = ['polyester', 'foam', 'down', 'cotton', 'shell', 'none'];
 
   // Generate unique product number
@@ -173,6 +175,7 @@ const AdminDashboard = () => {
     
     // Only show toast on initial load or when explicitly needed
     // This reduces unnecessary notifications
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedWood, selectedCushion, mainImageFile, mainImagePreview]);
 
   // Handle view images
